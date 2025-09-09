@@ -1,0 +1,15 @@
+import numpy as np
+
+matrix = np.array([[1, 2, 3],
+                   [4, 5, 6],
+                   [7, 8, 9]])
+
+# Sumar elementos por columna
+col_sum = np.sum(matrix, axis=0)
+print(col_sum)
+# Salida: [12 15 18]
+
+# Sumar elementos por fila
+row_sum = np.sum(matrix, axis=1)
+print(row_sum)
+# Salida: [ 6 15 24]
